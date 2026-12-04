@@ -1,0 +1,11 @@
+{
+  // Cloudflare Worker serving the static build in ./dist
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dandi-windows-doors-website",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
