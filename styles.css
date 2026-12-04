@@ -150,3 +150,13 @@ section[id] { scroll-margin-top: 84px; }
   .badge__icon svg { width: 15px; height: 15px; }
   .badge small { font-size: .72rem; }
 }
+/* Mobile only (Page 1 hero): headline → form → sub-heading → badges */
+@media (max-width: 767px) {
+  .hero__grid { display: flex; flex-direction: column; gap: 0; }
+  .hero__grid > div:first-child { display: contents; }
+  .hero__grid .eyebrow { order: 0; align-self: flex-start; }
+  .hero__grid h1 { order: 1; }
+  .hero__grid #form { order: 2; width: 100%; margin: .25rem 0 1.5rem; background: #fff; }
+  .hero__grid .hero__sub { order: 3; }
+  .hero__grid .badges { order: 4; margin-top: 0; }
+}
